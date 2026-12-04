@@ -24,7 +24,7 @@
 </p>
 
 <!-- kg-personal-portfolio-v1 -->
-<p align="center"><strong>KG Professional Portfolio 1.0</strong> · 7 projects · 7 case studies · 5 interactive demos · PT/EN</p>
+<p align="center"><strong>KG Professional Portfolio 1.0</strong> · 7 demonstrative projects · 8 case studies including Nexus · 5 portfolio lab demos · PT/EN/ES</p>
 
 <!-- kg-current-training -->
 **Formação complementar em andamento / Ongoing supplementary training:** Data Science Academy — Fundamentos de Data Science e Inteligência Artificial (24 h), Fundamentos de Engenharia de Dados (24 h), Fundamentos de Python (96 h), Microsoft Power BI para Business Intelligence e Data Science; Coddy — Java. Cursos em andamento, não certificados concluídos / Courses in progress, not completed certifications.
@@ -32,6 +32,19 @@
 **Projetos demonstrativos / Demonstrative projects:** SQL/Python maintenance analytics; Apps Script/REST data quality; pricing, Flask/SQLite and Java operations; guided Python/Streamlit/Groq AI prototype. [Public résumé / Currículo público](https://kgasil.github.io/portfolio/resume.html).
 
 ---
+
+
+
+<!-- kg-nexus-case-v1 -->
+## Nexus — Case de aplicação empresarial / Enterprise application case
+
+[**K&G Vision — Nexus | Apresentação e demonstração / Presentation and demo**](https://kgasil.github.io/nexus/)
+
+Primeiro projeto da K&G Vision direcionado a uma grande empresa, desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort, conforme relato do idealizador. Engenharia de processos, automação documental, revisão humana e rastreabilidade. Implantação privada e homologação em andamento. O exemplo público é fictício, sem dados, regras ou documentos corporativos. Não implica contratação, parceria formal, aprovação ou resultados medidos.
+
+K&G Vision's first project aimed at a large enterprise, developed for the Bosch Home Comfort technical proposal context, as reported by its creator. Process engineering, document automation, human review and traceability. Private deployment and acceptance pending. The public example is synthetic; no corporate data, rules or documents are disclosed. No claim of commercial engagement, formal partnership, approval or measured outcomes.
+
+Nexus é uma aplicação empresarial complementar aos cinco projetos GRAAL; não modifica os pilares ou a identidade visual institucional. / Nexus is an enterprise application complementary to the five GRAAL initiatives; their pillars and visual identity remain unchanged.
 
 ## About
 
