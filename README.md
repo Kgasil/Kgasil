@@ -44,7 +44,7 @@ Tudo roda no navegador, sem persistência ou conexão com a aplicação privada.
 <!-- /nexus-lab-v4 -->
 
 
-<p align="center"><a href="https://kgasil.github.io/nexus/"><img src="assets/nexus-enterprise-case.svg" width="900" alt="Nexus — first enterprise outcome of GRAAL; explore synthetic demo"></a></p>
+<p align="center"><a href="https://kgasil.github.io/nexus/"><img src="assets/nexus-synergy-platinum-v4.svg" width="900" alt="Nexus — first enterprise outcome of GRAAL; explore synthetic demo"></a></p>
 
 **Nexus** is the first enterprise outcome of applying the GRAAL methodology, developed for the technical proposal context of Bosch Home Comfort, as reported by the creator. It brings together structured information, document automation, human review and traceability.
 
