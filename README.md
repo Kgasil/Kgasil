@@ -31,6 +31,19 @@ Production Engineering student at UNIVESP (expected graduation: December 2027) a
 
 ## Featured enterprise case
 
+<!-- nexus-lab-v4 -->
+**Nexus Lab v4 · Integração e Transformação / Integration & Transformation** — [Experimentar / Try the laboratory](https://kgasil.github.io/nexus/#demo)
+
+Identidade aprovada: **Sinergia**, cinco formas convergentes; turquesa platina (`#A0D8D5`), ciano profundo (`#4BA6B0`), fundo (`#172B30`). / Approved identity: Synergy, five convergent forms; platinum turquoise and deep cyan.
+
+O laboratório público inclui seis demandas iniciais fictícias, criação de até 30 demandas por sessão, filtros, equipes e prioridades fictícias, seis atividades parametrizadas, cálculo didático de horas, checklist obrigatório para validação simulada, histórico de versões, indicadores, exportação TXT e CSV. / The public lab includes six initial synthetic requests, up to 30 per session, filters, fictional teams and priorities, six parameterized activities, illustrative hour calculation, a mandatory simulated validation checklist, revision history, indicators, and TXT/CSV export.
+
+Tudo roda no navegador, sem persistência ou conexão com a aplicação privada. As horas são arbitrárias para fins demonstrativos, não estimativas reais; os arquivos exportados são exemplos sem validade comercial. / Browser-only, with no persistence or private-system connection. Hours are arbitrary illustrative parameters, not actual estimates; exports have no commercial validity.
+
+**Verificação / Verification:** 20/20 verificações de lógica JavaScript em DOM simulado; validação visual e em navegador real ainda pendentes. / 20/20 JavaScript logic checks in a simulated DOM; visual and real-browser validation remain pending. O portal operacional mantém seus próprios bloqueios de homologação / Operational release gates remain unchanged.
+<!-- /nexus-lab-v4 -->
+
+
 <p align="center"><a href="https://kgasil.github.io/nexus/"><img src="assets/nexus-enterprise-case.svg" width="900" alt="Nexus — first enterprise outcome of GRAAL; explore synthetic demo"></a></p>
 
 **Nexus** is the first enterprise outcome of applying the GRAAL methodology, developed for the technical proposal context of Bosch Home Comfort, as reported by the creator. It brings together structured information, document automation, human review and traceability.
