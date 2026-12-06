@@ -16,7 +16,9 @@
 ---
 
 
-## Projetos empresariais / Enterprise projects
+## Criações independentes da K&G Vision / Independent creations by K&G Vision
+
+K&G Vision é a marca; o ecossistema GRAAL reúne exclusivamente Genesis, Rubedo, Argus, Aeris e Lilium. Nexus e Vinculum são criações independentes da marca, fora desse ecossistema. / K&G Vision is the brand; GRAAL comprises only Genesis, Rubedo, Argus, Aeris and Lilium. Nexus and Vinculum are independent creations outside that ecosystem.
 
 | Projeto / Project | Apresentação / Presentation | README público / Public README |
 | --- | --- | --- |
