@@ -156,3 +156,11 @@ The complete previous profile README, version history, security evidence links a
 </details>
 
 <p align="center"><em>Intelligence Without Boundaries. Engineered for Trust.</em></p>
+
+
+<!-- kg-vinculum-20261206 -->
+## Vinculum — Connection & Automation
+
+Projeto comercial multissetorial da K&G Vision: automação de atendimento, vendas, manutenção, reparos e agendamentos pelo WhatsApp. Pré-lançamento com demonstrações ilustrativas e consultas comerciais abertas; sem resultados comerciais medidos nem integração real homologada. / Multi-industry commercial initiative: WhatsApp automation for customer service, sales, maintenance, repairs and scheduling. Pre-launch with illustrative demos and business inquiries open; no measured commercial outcomes or approved live integration.
+
+[Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
