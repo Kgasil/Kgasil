@@ -16,17 +16,6 @@
 ---
 
 
-## Criações independentes da K&G Vision / Independent creations by K&G Vision
-
-K&G Vision é a marca; o ecossistema GRAAL reúne exclusivamente Genesis, Rubedo, Argus, Aeris e Lilium. Nexus e Vinculum são criações independentes da marca, fora desse ecossistema. / K&G Vision is the brand; GRAAL comprises only Genesis, Rubedo, Argus, Aeris and Lilium. Nexus and Vinculum are independent creations outside that ecosystem.
-
-| Projeto / Project | Apresentação / Presentation | README público / Public README |
-| --- | --- | --- |
-| **Nexus** — Integration & Transformation | [Site](https://kgasil.github.io/nexus/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) |
-| **Vinculum** — Connection & Automation | [Site](https://kgasil.github.io/vinculum/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum) |
-
-Código operacional privado; demonstrações públicas ilustrativas. / Private operational source; illustrative public demonstrations.
-
 ## About me
 
 Production Engineering student at UNIVESP (expected graduation: December 2027) and Industrial Chemistry technician. My experience connects CRM data governance, technical proposals, cost analysis, industrial operations and process automation.
@@ -41,28 +30,23 @@ Production Engineering student at UNIVESP (expected graduation: December 2027) a
 
 **Languages:** Portuguese (native) · English (C1) · Spanish (B1).
 
-## Featured enterprise case
+## Featured business solutions / Soluções empresariais
 
-<!-- nexus-lab-v4 -->
-**Nexus Lab v4 · Integração e Transformação / Integration & Transformation** — [Experimentar / Try the laboratory](https://kgasil.github.io/nexus/#demo)
+Independent creations by K&G Vision, separate from the five-pillar GRAAL ecosystem. / Criações independentes da marca, fora dos cinco pilares do GRAAL.
 
-Identidade aprovada: **Sinergia**, cinco formas convergentes; turquesa platina (`#A0D8D5`), ciano profundo (`#4BA6B0`), fundo (`#172B30`). / Approved identity: Synergy, five convergent forms; platinum turquoise and deep cyan.
+| | **Nexus** | **Vinculum** |
+| :--- | :--- | :--- |
+| Identity | <img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/nexus/assets/synergy.svg" width="110" alt="Nexus"> | <img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/vinculum/assets/vinculum.svg" width="110" alt="Vinculum"> |
+| Tagline | Integration & Transformation | Connection & Automation |
+| Focus | Technical proposals, structured requests, costs, reviews and traceability | Multi-industry WhatsApp automation, sales, services and scheduling |
+| Public status | Synthetic browser lab; private deployment under acceptance | Pre-launch; illustrative demo; business inquiries open |
+| Website | [Explore Nexus](https://kgasil.github.io/nexus/) | [Explore Vinculum](https://kgasil.github.io/vinculum/) |
+| Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) |
+| Documentation | [Public overview](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) | [Public overview and roadmap](https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum) |
 
-O laboratório público inclui seis demandas iniciais fictícias, criação de até 30 demandas por sessão, filtros, equipes e prioridades fictícias, seis atividades parametrizadas, cálculo didático de horas, checklist obrigatório para validação simulada, histórico de versões, indicadores, exportação TXT e CSV. / The public lab includes six initial synthetic requests, up to 30 per session, filters, fictional teams and priorities, six parameterized activities, illustrative hour calculation, a mandatory simulated validation checklist, revision history, indicators, and TXT/CSV export.
+Nexus was developed for the Bosch Home Comfort technical proposal context, as reported by the creator. Vinculum is a configurable automation initiative with planned commerce, services, appointments and enterprise capabilities. Neither public demonstration exposes operational code, corporate data or live integrations. No claim of corporate endorsement or measured outcomes.
 
-Tudo roda no navegador, sem persistência ou conexão com a aplicação privada. As horas são arbitrárias para fins demonstrativos, não estimativas reais; os arquivos exportados são exemplos sem validade comercial. / Browser-only, with no persistence or private-system connection. Hours are arbitrary illustrative parameters, not actual estimates; exports have no commercial validity.
-
-**Verificação / Verification:** 20/20 verificações de lógica JavaScript em DOM simulado; validação visual e em navegador real ainda pendentes. / 20/20 JavaScript logic checks in a simulated DOM; visual and real-browser validation remain pending. O portal operacional mantém seus próprios bloqueios de homologação / Operational release gates remain unchanged.
-<!-- /nexus-lab-v4 -->
-
-
-<p align="center"><a href="https://kgasil.github.io/nexus/"><img src="assets/nexus-synergy-platinum-v4.svg" width="900" alt="Nexus — first enterprise outcome of GRAAL; explore synthetic demo"></a></p>
-
-**Nexus** is the first enterprise outcome of applying the GRAAL methodology, developed for the technical proposal context of Bosch Home Comfort, as reported by the creator. It brings together structured information, document automation, human review and traceability.
-
-[Explore Nexus](https://kgasil.github.io/nexus/) · [Interactive demo](https://kgasil.github.io/nexus/#demo) · [Case study](https://kgasil.github.io/portfolio/cases.html#nexus)
-
-*Private deployment and acceptance testing are ongoing. The public demo is entirely synthetic; no corporate data, operational code or internal business rules are disclosed. No claim of formal endorsement, commercial partnership or measured results.*
+[Portfolio case study](https://kgasil.github.io/portfolio/cases.html#nexus) · [K&G Vision business solutions](https://kgasil.github.io/#criacoes)
 
 ## Selected technical work
 
@@ -106,7 +90,7 @@ These repositories include independent demonstrations, conceptual specifications
 
 **GRAAL: Learn · Build · Protect · Simplify · Evolve**
 
-Five projects with complementary missions. Nexus is an enterprise outcome of the methodology, not a sixth project.
+Five projects with complementary missions. Nexus and Vinculum are independent business creations by the brand, not additional GRAAL pillars.
 
 | Pillar | Project | Explore |
 | --- | --- | --- |
@@ -116,7 +100,7 @@ Five projects with complementary missions. Nexus is an enterprise outcome of the
 | Simplify | <img src="assets/dot-aeris.svg" width="14" alt=""> **Aeris** — productivity and automation | [Website](https://kgasil.github.io/aeris/) · [Repository](https://github.com/Kgasil/aeris) |
 | Evolve | <img src="assets/dot-lilium.svg" width="14" alt=""> **Lilium** — business intelligence | [Website](https://kgasil.github.io/lilium/) · [Repository](https://github.com/Kgasil/lilium) |
 
-[Explore GRAAL](https://kgasil.github.io/#graal) · [Integrated lab](https://kgasil.github.io/graal/) · [Nexus](https://kgasil.github.io/nexus/)
+[Explore GRAAL](https://kgasil.github.io/#graal) · [Integrated lab](https://kgasil.github.io/graal/) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/)
 
 K&G Vision remains an independent initiative, not an incorporated company. Any collaboration is subject to formal agreement, eligibility and authorization.
 
@@ -136,9 +120,9 @@ K&G Vision remains an independent initiative, not an incorporated company. Any c
 
 Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Industrial. Minha trajetória conecta governança de CRM, dados, orçamentação técnica, operações industriais e automação. Busco oportunidades júnior em **Análise de Dados, BI, Qualidade de Dados, Automação e Análise de Operações**, especialmente remotas ou híbridas.
 
-**Nexus** é o primeiro resultado empresarial do GRAAL, desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort. A implantação privada e a homologação estão em andamento; a demonstração pública utiliza exclusivamente exemplos fictícios. Não é um sexto projeto da K&G Vision.
+**Nexus** (propostas técnicas e rastreabilidade) e **Vinculum** (automação multissetorial de atendimento e operações) são criações empresariais independentes da K&G Vision. As demonstrações são fictícias; a implantação operacional depende de validação. O GRAAL permanece composto exclusivamente por cinco pilares.
 
-[Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [K&G Vision](https://kgasil.github.io/)
+[Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [K&G Vision](https://kgasil.github.io/)
 
 <details>
 <summary>Experiência e formação complementar</summary>
@@ -163,16 +147,8 @@ Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Indu
 <details>
 <summary>Historical documentation / Documentação histórica</summary>
 
-The complete previous profile README, version history, security evidence links and brand records are preserved in the [04 Dec 2026 profile archive](docs/profile-history-2026-12-04.md). Historical statements may be outdated; the current project catalog and most restrictive notices prevail.
+The complete previous profile README, version history, security evidence links and brand records are preserved in the [04 Dec 2026 profile archive](docs/profile-history-2026-12-04.md). Historical statements may be outdated; the current project catalog and most restrictive notices prevail. [Previous complete README](https://github.com/Kgasil/Kgasil/blob/6fa321387659824c14490690ed18c301441886de/README.md).
 
 </details>
 
 <p align="center"><em>Intelligence Without Boundaries. Engineered for Trust.</em></p>
-
-
-<!-- kg-vinculum-20261206 -->
-## Vinculum — Connection & Automation
-
-Projeto comercial multissetorial da K&G Vision: automação de atendimento, vendas, manutenção, reparos e agendamentos pelo WhatsApp. Pré-lançamento com demonstrações ilustrativas e consultas comerciais abertas; sem resultados comerciais medidos nem integração real homologada. / Multi-industry commercial initiative: WhatsApp automation for customer service, sales, maintenance, repairs and scheduling. Pre-launch with illustrative demos and business inquiries open; no measured commercial outcomes or approved live integration.
-
-[Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
