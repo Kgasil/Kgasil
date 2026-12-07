@@ -44,7 +44,7 @@ Independent creations by K&G Vision, separate from the five-pillar GRAAL ecosyst
 | Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) |
 | Documentation | [Public overview](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) | [Public overview and roadmap](https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum) |
 
-Nexus was developed for the Bosch Home Comfort technical proposal context, as reported by the creator. Vinculum is a configurable automation initiative with planned commerce, services, appointments and enterprise capabilities. Neither public demonstration exposes operational code, corporate data or live integrations. No claim of corporate endorsement or measured outcomes.
+Nexus was developed for the Bosch Home Comfort technical proposal context, as reported by the creator. Vinculum is a configurable automation initiative with planned commerce, services, appointments and enterprise capabilities. Vinculum Connect adds a private, reusable white-label prototype for WhatsApp reception, scheduling, SDR qualification, closer handoff, proposal generation, follow-up and customer support. Neither public demonstration exposes operational code, corporate data or live integrations. No claim of corporate endorsement or measured outcomes.
 
 [Portfolio case study](https://kgasil.github.io/portfolio/cases.html#nexus) · [K&G Vision business solutions](https://kgasil.github.io/#criacoes)
 
@@ -120,7 +120,7 @@ K&G Vision remains an independent initiative, not an incorporated company. Any c
 
 Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Industrial. Minha trajetória conecta governança de CRM, dados, orçamentação técnica, operações industriais e automação. Busco oportunidades júnior em **Análise de Dados, BI, Qualidade de Dados, Automação e Análise de Operações**, especialmente remotas ou híbridas.
 
-**Nexus** (propostas técnicas e rastreabilidade) e **Vinculum** (automação multissetorial de atendimento e operações) são criações empresariais independentes da K&G Vision. As demonstrações são fictícias; a implantação operacional depende de validação. O GRAAL permanece composto exclusivamente por cinco pilares.
+**Nexus** (propostas técnicas e rastreabilidade) e **Vinculum** (automação multissetorial de atendimento e operações) são criações empresariais independentes da K&G Vision. O Vinculum Connect reúne demonstrações privadas personalizáveis de recepção pelo WhatsApp, agenda, SDR, closer, propostas, acompanhamento e suporte. As demonstrações são fictícias; a implantação operacional depende de validação. O GRAAL permanece composto exclusivamente por cinco pilares.
 
 [Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [K&G Vision](https://kgasil.github.io/)
 
