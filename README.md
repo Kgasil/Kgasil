@@ -30,7 +30,22 @@ Production Engineering student at UNIVESP (expected graduation: December 2027) a
 
 **Languages:** Portuguese (native) · English (C1) · Spanish (B1).
 
-## Featured creations — Fruits of GRAAL / Frutos do GRAAL
+## Selected work — Data, BI & Operations / Projetos em destaque
+
+| Project | Stack | Focus |
+| --- | --- | --- |
+| [Maintenance Analytics](https://github.com/Kgasil/analise-dados-manutencao-sql-powerbi) | SQL · Python · BI | Tested synthetic ETL, 1,200 valid orders, KPIs, quality audit and BI-ready exports |
+| [CNPJ Data Enrichment](https://github.com/Kgasil/automacao-enriquecimento-cnpj-apps-script) | Apps Script · REST | Data quality, check-digit validation and offline tests |
+| [Technical Quoting](https://github.com/Kgasil/sistema-orcamentacao-tecnica-automatizada) | Apps Script · Sheets | Cost and pricing logic |
+| [Demand Control](https://github.com/Kgasil/sistema-controle-demandas-fullstack) | Python · Flask · SQLite | Local operations API, tests and safe text rendering |
+| [Process Integration](https://github.com/Kgasil/integracao-crm-webhooks-n8n-make) | n8n · Make · Webhooks | Conceptual integration specification |
+| [Demand Prioritization](https://github.com/Kgasil/gestao-prioridade-demandas-java) | Java | OOP, business rules and SLA |
+
+**Start here:** [Reproduce the maintenance pipeline](https://github.com/Kgasil/analise-dados-manutencao-sql-powerbi#case-principal--pipeline-integrado-2026-12-08) · [Power BI modeling guide](https://github.com/Kgasil/analise-dados-manutencao-sql-powerbi/blob/main/docs/POWER_BI.md). Results are synthetic; no PBIX or real business impact is claimed.
+
+[View all case studies](https://kgasil.github.io/portfolio/cases.html) · [Interactive portfolio lab](https://kgasil.github.io/portfolio/lab.html) · [All repositories](https://github.com/Kgasil?tab=repositories)
+
+## K&G Vision — Products / Frutos do GRAAL
 
 Independent creations by K&G Vision, separate from the five-pillar GRAAL ecosystem. / Criações independentes da marca, fora dos cinco pilares do GRAAL.
 
@@ -51,19 +66,6 @@ Nexus was developed for the Bosch Home Comfort technical proposal context, as re
 **Development update — 08 Dec 2026:** Nexus Rev09 expands the integrated technical quotation workflow, alongside a private HVAC Knowledge Lab. Vinculum is moving toward integrated Engine, Experience, Control and Tracking, with private synthetic candidates and consolidated validation still pending. Public demonstrations remain separate from private systems; live messaging, payments and billing are not enabled.
 
 **Atualização — 08/12/2026:** Nexus Rev09 e HVAC Knowledge Lab ampliam a engenharia de propostas e a pesquisa técnica. Vinculum avança para motor, experiência, controle e rastreamento integrados. A homologação consolidada permanece pendente; demonstrações públicas são fictícias.
-
-## Selected technical work
-
-| Project | Stack | Focus |
-| --- | --- | --- |
-| [Maintenance Analytics](https://github.com/Kgasil/analise-dados-manutencao-sql-powerbi) | SQL · Python | KPIs, cleaning and maintenance analytics |
-| [CNPJ Data Enrichment](https://github.com/Kgasil/automacao-enriquecimento-cnpj-apps-script) | Apps Script · REST | Data quality and enrichment |
-| [Technical Quoting](https://github.com/Kgasil/sistema-orcamentacao-tecnica-automatizada) | Apps Script · Sheets | Cost and pricing logic |
-| [Demand Control](https://github.com/Kgasil/sistema-controle-demandas-fullstack) | Python · Flask · SQLite | Full-stack operations demo |
-| [Process Integration](https://github.com/Kgasil/integracao-crm-webhooks-n8n-make) | n8n · Make · Webhooks | Conceptual integration specification |
-| [Demand Prioritization](https://github.com/Kgasil/gestao-prioridade-demandas-java) | Java | OOP, business rules and SLA |
-
-[View all case studies](https://kgasil.github.io/portfolio/cases.html) · [Interactive portfolio lab](https://kgasil.github.io/portfolio/lab.html) · [All repositories](https://github.com/Kgasil?tab=repositories)
 
 <details>
 <summary>Additional learning projects and automations</summary>
@@ -88,7 +90,7 @@ These repositories include independent demonstrations, conceptual specifications
 
 ---
 
-## K&G Vision — independent technology initiative
+## K&G Vision — Research & Development / GRAAL
 
 <p align="center"><a href="https://kgasil.github.io/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/assets/brand-banner.svg?v=20261127-graal" alt="K&amp;G Vision — Intelligence Without Boundaries. Engineered for Trust." width="900"></a></p>
 
