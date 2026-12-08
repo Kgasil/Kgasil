@@ -30,7 +30,7 @@ Production Engineering student at UNIVESP (expected graduation: December 2027) a
 
 **Languages:** Portuguese (native) · English (C1) · Spanish (B1).
 
-## Featured business solutions / Soluções empresariais
+## Featured creations — Fruits of GRAAL / Frutos do GRAAL
 
 Independent creations by K&G Vision, separate from the five-pillar GRAAL ecosystem. / Criações independentes da marca, fora dos cinco pilares do GRAAL.
 
@@ -38,7 +38,7 @@ Independent creations by K&G Vision, separate from the five-pillar GRAAL ecosyst
 | :--- | :--- | :--- |
 | Identity | <img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/nexus/assets/synergy.svg" width="110" alt="Nexus"> | <img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/vinculum/assets/vinculum.svg" width="110" alt="Vinculum"> |
 | Tagline | Integration & Transformation | Connection & Automation |
-| Focus | Technical proposals, structured requests, costs, reviews and traceability | Multi-industry WhatsApp automation, sales, services and scheduling |
+| Focus | Technical proposal workflows, SLAs, parts and service libraries, cost analysis, approvals and HVAC documentation research | Multi-industry automation: customer service, commerce, services, scheduling, finance and delivery |
 | Public status | Synthetic browser lab; private deployment under acceptance | Pre-launch; illustrative demo; business inquiries open |
 | Website | [Explore Nexus](https://kgasil.github.io/nexus/) | [Explore Vinculum](https://kgasil.github.io/vinculum/) |
 | Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) |
@@ -47,6 +47,10 @@ Independent creations by K&G Vision, separate from the five-pillar GRAAL ecosyst
 Nexus was developed for the Bosch Home Comfort technical proposal context, as reported by the creator. Vinculum is a configurable automation initiative with planned commerce, services, appointments and enterprise capabilities. Vinculum Connect adds a private, reusable white-label prototype for WhatsApp reception, scheduling, SDR qualification, closer handoff, proposal generation, follow-up and customer support. Neither public demonstration exposes operational code, corporate data or live integrations. No claim of corporate endorsement or measured outcomes.
 
 [Portfolio case study](https://kgasil.github.io/portfolio/cases.html#nexus) · [K&G Vision business solutions](https://kgasil.github.io/#criacoes)
+
+**Development update — 08 Dec 2026:** Nexus Rev09 expands the integrated technical quotation workflow, alongside a private HVAC Knowledge Lab. Vinculum is moving toward integrated Engine, Experience, Control and Tracking, with private synthetic candidates and consolidated validation still pending. Public demonstrations remain separate from private systems; live messaging, payments and billing are not enabled.
+
+**Atualização — 08/12/2026:** Nexus Rev09 e HVAC Knowledge Lab ampliam a engenharia de propostas e a pesquisa técnica. Vinculum avança para motor, experiência, controle e rastreamento integrados. A homologação consolidada permanece pendente; demonstrações públicas são fictícias.
 
 ## Selected technical work
 
