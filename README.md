@@ -18,13 +18,13 @@
 
 ## About me
 
-I am a Production Engineering student at UNIVESP (expected graduation: December 2027) and an Industrial Chemistry technician. I work at the intersection of data analytics, business intelligence and process engineering, combining hands-on industrial experience with software and automation. My focus is building reliable information flows, reproducible analyses and tools that support operational decisions.
+I am a Production Engineering student at UNIVESP and an Industrial Chemistry technician. I work at the intersection of data analytics, business intelligence and process engineering, combining hands-on industrial experience with software and automation. My focus is building reliable information flows, reproducible analyses and tools that support operational decisions.
 
 | Experience | Focus |
 | --- | --- |
-| **Innove Consult** | Data quality, CRM governance, process indicators and automation |
-| **Bosch Home Comfort** | Technical proposals, cost analysis and coordination between technical and commercial teams |
-| **Johnson & Johnson** | Industrial operations, spreadsheet automation, traceability and continuous improvement |
+| **Innove Consult** | CRM data governance, auditing and cleansing, workflow mapping, API/webhook automation and operational KPIs |
+| **Bosch Home Comfort** | HVAC/PSA technical proposals, cost and pricing analysis, supplier coordination and automated calculation tools |
+| **Johnson & Johnson** | Industrial operations and maintenance, Excel dashboards, Apps Script automation, parts traceability, preventive/corrective support and 5S/5W2H |
 
 **Career direction:** Junior Data Analyst · BI Analyst · Data Quality · Operations Analytics · Process Automation. Open to remote and hybrid opportunities in Brazil and internationally. Based in São José dos Campos, Brazil.
 
@@ -61,9 +61,9 @@ Independent solutions inspired by the GRAAL methodology, separate from its five 
     <td>Contextual conversational AI assistance, designed around authorized screen context, voice, text and accessibility.</td>
   </tr>
   <tr>
-    <td><strong>Status:</strong> Private validation; synthetic browser lab.</td>
-    <td><strong>Status:</strong> Pre-launch; synthetic demos and private validation.</td>
-    <td><strong>Status:</strong> Concept and prototyping; synthetic public Mini Lab.</td>
+    <td><strong>Status:</strong> Development complete; private rollout underway.</td>
+    <td><strong>Status:</strong> Development complete; rollout underway.</td>
+    <td><strong>Status:</strong> Development complete; private Windows rollout underway.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://kgasil.github.io/nexus/">Website</a> · <a href="https://kgasil.github.io/nexus/#demo">Demo</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/nexus">Docs</a></td>
@@ -72,7 +72,17 @@ Independent solutions inspired by the GRAAL methodology, separate from its five 
   </tr>
 </table>
 
-**Engineering focus — December 2026**
+**Test-based efficiency indicators / Indicadores de eficiência em testes**
+
+| Solution | Baseline | Outcome |
+| --- | --- | --- |
+| Nexus | 10 min per technical proposal | 5 min per proposal — **50% less time**, 2× theoretical hourly capacity |
+| Vinculum | 10 min restaurant response; 30 min maintenance response | AI-assisted automated replies, with human review of exceptions |
+| Iris | 5 min manual information search | Real-time contextual assistance by voice and authorized screen context |
+
+Results reported by the creator in test scenarios; no audited production impact or exact post-automation latency is claimed. Deployment is underway, not independently verified. / Resultados informados pelo idealizador em cenários de teste; implantação em andamento, sem alegação de impacto comercial auditado.
+
+**Engineering focus / Foco de engenharia**
 
 | Initiative | Development direction |
 | --- | --- |
@@ -80,9 +90,9 @@ Independent solutions inspired by the GRAAL methodology, separate from its five 
 | Nexus HVAC Knowledge Lab | Traceable Hitachi and YORK documentation, models, parts and kits; coverage and source validation |
 | Vinculum | Integrated operational workflows across commerce, services, customer experience, delivery and financial controls |
 | Vinculum Connect | Private white-label sales demonstrations: WhatsApp reception, scheduling, SDR, closer, proposals and customer support |
-| Iris | Accessible contextual assistance; desktop prototype, user-controlled privacy and future authorized perception |
+| Iris | Accessible contextual assistance; Windows application, user-controlled privacy and authorized perception |
 
-Nexus originated in the Bosch Home Comfort technical proposal context, as reported by the creator. Public demonstrations use fictional data; private systems, operational code and client-specific materials are not exposed. Live messaging, payment processing and real screen/microphone capture are not available in the public demos. No corporate endorsement, production readiness or measured commercial outcomes are claimed.
+Nexus originated in the Bosch Home Comfort technical proposal context, as reported by the creator. Public demonstrations use fictional data; private systems, operational code and client-specific materials are not exposed. Live messaging, payment processing and real screen/microphone capture are not available in the public demos. Development completion is reported by the creator. Deployment and applicable acceptance gates remain separate; no corporate endorsement or audited commercial outcome is claimed.
 
 [Explore business solutions](https://kgasil.github.io/#criacoes) · [Portfolio case studies](https://kgasil.github.io/portfolio/cases.html)
 
@@ -105,7 +115,7 @@ These repositories include independent demonstrations, conceptual specifications
 | Development practice | Python, Flask, Java, JavaScript, SQLite |
 | Learning and research | Data engineering, LLM integration, AI evaluation, security and assurance |
 
-**Ongoing supplementary learning:** Data Science Academy — Fundamentals of Data Science and AI (24 h), Data Engineering (24 h), Python (96 h), Power BI; Coddy — Java. Courses in progress, not completed certifications.
+**Ongoing supplementary learning:** Data Science Academy — Fundamentals of Data Science and AI (24 h), Data Engineering (24 h), Python (96 h), Power BI; Coddy — Java; TryHackMe — Cybersecurity (in progress, duration unspecified). Courses in progress, not completed certifications.
 
 ---
 
@@ -145,7 +155,7 @@ K&G Vision remains an independent initiative, not an incorporated company. Any c
 
 Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Industrial. Minha trajetória conecta governança de CRM, dados, orçamentação técnica, operações industriais e automação. Busco oportunidades júnior em **Análise de Dados, BI, Qualidade de Dados, Automação e Análise de Operações**, especialmente remotas ou híbridas.
 
-**Nexus** (propostas técnicas e conhecimento HVAC), **Vinculum** (automação multissetorial de atendimento e operações) e **Iris** (assistência contextual por IA, com acessibilidade e privacidade desde a concepção) são criações empresariais independentes da K&G Vision. O Vinculum Connect reúne demonstrações privadas personalizáveis de recepção pelo WhatsApp, agenda, SDR, closer, propostas, acompanhamento e suporte. As demonstrações são fictícias; a implantação operacional depende de validação. O GRAAL permanece composto exclusivamente por cinco pilares.
+**Nexus** (propostas técnicas e conhecimento HVAC), **Vinculum** (automação multissetorial de atendimento e operações) e **Iris** (assistência contextual por IA, com acessibilidade e privacidade desde a concepção) são criações empresariais independentes da K&G Vision. O Vinculum Connect reúne demonstrações privadas personalizáveis de recepção pelo WhatsApp, agenda, SDR, closer, propostas, acompanhamento e suporte. O desenvolvimento dos três projetos foi concluído segundo o idealizador e a implantação está em andamento. Nos testes, o Nexus reduziu o tempo por proposta de 10 para 5 minutos (50%); o Vinculum automatiza respostas antes manuais (referências de 10 min em restaurantes e 30 min em manutenção), com revisão humana de exceções; o Iris oferece assistência em tempo real em lugar de pesquisas manuais com referência de 5 minutos. As demonstrações públicas continuam fictícias; os resultados não são indicadores comerciais auditados. O GRAAL permanece composto exclusivamente por cinco pilares.
 
 [Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [Iris](https://kgasil.github.io/iris/) · [K&G Vision](https://kgasil.github.io/)
 
@@ -155,8 +165,8 @@ Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Indu
 - Innove Consult — governança e qualidade de dados de CRM, indicadores e automação.
 - Bosch Home Comfort — propostas técnicas, análise de custos e suporte operacional.
 - Johnson & Johnson — operações industriais, rastreabilidade, automação de planilhas e melhoria contínua.
-- Engenharia de Produção — UNIVESP, previsão 12/2027; técnico em Química Industrial.
-- Estudos em andamento: fundamentos de Data Science, engenharia de dados, Python, Power BI e Java. Não são certificações concluídas.
+- Engenharia de Produção — UNIVESP; técnico em Química Industrial.
+- Estudos em andamento: fundamentos de Data Science, engenharia de dados, Python, Power BI, Java e Cybersecurity (TryHackMe). Não são certificações concluídas.
 - Português nativo, inglês C1 e espanhol B1.
 
 [Repositório do portfólio em português](https://github.com/Kgasil/portfolio-pt)
@@ -172,9 +182,9 @@ A public overview of development priorities, not a delivery commitment. Internal
 | Workstream | Next focus | Reference |
 | --- | --- | --- |
 | Data & BI portfolio | Reproducibility, documentation and BI modeling | [Maintenance analytics](https://github.com/Kgasil/analise-dados-manutencao-sql-powerbi) |
-| Nexus | Private workflow validation and technical knowledge coverage | [Public overview](https://kgasil.github.io/nexus/) |
-| Vinculum | Integrated synthetic workflows and validation | [Public overview](https://kgasil.github.io/vinculum/) |
-| Iris | Accessible desktop prototype and consent-first design | [Public overview](https://kgasil.github.io/iris/) |
+| Nexus | Controlled rollout, acceptance and technical knowledge coverage | [Public overview](https://kgasil.github.io/nexus/) |
+| Vinculum | Controlled rollout and external integration acceptance | [Public overview](https://kgasil.github.io/vinculum/) |
+| Iris | Windows rollout, accessibility and consent-first validation | [Public overview](https://kgasil.github.io/iris/) |
 | GRAAL | Research, learning and product quality | [Component catalog](https://github.com/Kgasil/kgasil.github.io/blob/main/docs/graal-catalog.md) |
 | Security & trust | Preserve release gates, review evidence and maintain documented restrictions | [Security policy](https://github.com/Kgasil/kgasil.github.io/blob/main/SECURITY.md) |
 
