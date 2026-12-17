@@ -139,9 +139,6 @@ Five projects with complementary missions. Nexus, Vinculum and Iris are independ
 
 K&G Vision remains an independent initiative, not an incorporated company. Any collaboration is subject to formal agreement, eligibility and authorization.
 
-> [!WARNING]
-> **Security and release status / Segurança e distribuição:** Prefer browser demos. Genesis Mini and Argus Mini installation remain paused pending Microsoft review. Aeris and Lilium Desktop candidates remain subject to their documented release gates; experimental previews are not stable or independently certified. Never bypass security alerts or restore quarantined files. Consult the most restrictive applicable project notice before installing anything.
-
 [Current component catalog](https://github.com/Kgasil/kgasil.github.io/blob/main/docs/graal-catalog.md) · [Distribution center](https://kgasil.github.io/distribuicao.html) · [Security policy](https://github.com/Kgasil/kgasil.github.io/blob/main/SECURITY.md)
 
 <details>
