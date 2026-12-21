@@ -61,7 +61,7 @@ Independent solutions inspired by the GRAAL methodology, separate from its five 
     <td>Contextual conversational AI assistance, designed around authorized screen context, voice, text and accessibility.</td>
   </tr>
   <tr>
-    <td><strong>Status:</strong> Development complete; private rollout underway.</td>
+    <td><strong>Status:</strong> Final private validation; controlled release preparation. Business inquiries open.</td>
     <td><strong>Status:</strong> Development complete; rollout underway.</td>
     <td><strong>Status:</strong> Development complete; private Windows rollout underway.</td>
   </tr>
@@ -71,6 +71,14 @@ Independent solutions inspired by the GRAAL methodology, separate from its five 
     <td align="center"><a href="https://kgasil.github.io/iris/">Website &amp; Mini Lab</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/iris">Docs</a></td>
   </tr>
 </table>
+
+### Nexus — Featured enterprise case / Case empresarial em destaque
+
+From HVAC quotation automation to technical knowledge engineering and separate internal and customer-facing portals. The project is in final private validation and preparation for controlled release. **K&G Vision welcomes inquiries for tailored enterprise systems**: technical knowledge portals, document search, quotation automation and operational workflows. Each engagement begins with process discovery, an agreed scope and authorized data.
+
+Da orçamentação HVAC à inteligência técnica e aos portais Interno e Cliente: o Nexus está na fase final de homologação privada. Empresas interessadas em soluções próprias de consulta técnica, orçamentação e automação podem entrar em contato para discutir um projeto sob medida.
+
+[Read the full journey / Conheça a trajetória](https://kgasil.github.io/nexus/#trajetoria) · [Detailed case / Documentação pública](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) · [Discuss a project / Converse sobre seu projeto](https://www.linkedin.com/in/kaio-gabriel-da-silva)
 
 **Test-based efficiency indicators / Indicadores de eficiência em testes**
 
@@ -92,7 +100,7 @@ Results reported by the creator in test scenarios; no audited production impact 
 | Vinculum Connect | Private white-label sales demonstrations: WhatsApp reception, scheduling, SDR, closer, proposals and customer support |
 | Iris | Accessible contextual assistance; Windows application, user-controlled privacy and authorized perception |
 
-Nexus originated in the Bosch Home Comfort technical proposal context, as reported by the creator. Public demonstrations use fictional data; private systems, operational code and client-specific materials are not exposed. Live messaging, payment processing and real screen/microphone capture are not available in the public demos. Development completion is reported by the creator. Deployment and applicable acceptance gates remain separate; no corporate endorsement or audited commercial outcome is claimed.
+Nexus originated in the Bosch Home Comfort technical proposal context, as reported by the creator. Public demonstrations use fictional data; private systems, operational code and client-specific materials are not exposed. Live messaging, payment processing and real screen/microphone capture are not available in the public demos. Project status is reported by the creator. Deployment and applicable acceptance gates remain separate; no corporate endorsement or audited commercial outcome is claimed.
 
 [Explore business solutions](https://kgasil.github.io/#criacoes) · [Portfolio case studies](https://kgasil.github.io/portfolio/cases.html)
 
@@ -152,7 +160,7 @@ K&G Vision remains an independent initiative, not an incorporated company. Any c
 
 Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Industrial. Minha trajetória conecta governança de CRM, dados, orçamentação técnica, operações industriais e automação. Busco oportunidades júnior em **Análise de Dados, BI, Qualidade de Dados, Automação e Análise de Operações**, especialmente remotas ou híbridas.
 
-**Nexus** (propostas técnicas e conhecimento HVAC), **Vinculum** (automação multissetorial de atendimento e operações) e **Iris** (assistência contextual por IA, com acessibilidade e privacidade desde a concepção) são criações empresariais independentes da K&G Vision. O Vinculum Connect reúne demonstrações privadas personalizáveis de recepção pelo WhatsApp, agenda, SDR, closer, propostas, acompanhamento e suporte. O desenvolvimento dos três projetos foi concluído segundo o idealizador e a implantação está em andamento. Nos testes, o Nexus reduziu o tempo por proposta de 10 para 5 minutos (50%); o Vinculum automatiza respostas antes manuais (referências de 10 min em restaurantes e 30 min em manutenção), com revisão humana de exceções; o Iris oferece assistência em tempo real em lugar de pesquisas manuais com referência de 5 minutos. As demonstrações públicas continuam fictícias; os resultados não são indicadores comerciais auditados. O GRAAL permanece composto exclusivamente por cinco pilares.
+**Nexus** (propostas técnicas e conhecimento HVAC), **Vinculum** (automação multissetorial de atendimento e operações) e **Iris** (assistência contextual por IA, com acessibilidade e privacidade desde a concepção) são criações empresariais independentes da K&G Vision. O Vinculum Connect reúne demonstrações privadas personalizáveis de recepção pelo WhatsApp, agenda, SDR, closer, propostas, acompanhamento e suporte. O Nexus está na fase final de homologação privada e preparação para lançamento controlado; os demais projetos seguem suas respectivas etapas de implantação. Nos testes, o Nexus reduziu o tempo por proposta de 10 para 5 minutos (50%); o Vinculum automatiza respostas antes manuais (referências de 10 min em restaurantes e 30 min em manutenção), com revisão humana de exceções; o Iris oferece assistência em tempo real em lugar de pesquisas manuais com referência de 5 minutos. As demonstrações públicas continuam fictícias; os resultados não são indicadores comerciais auditados. O GRAAL permanece composto exclusivamente por cinco pilares.
 
 [Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [Iris](https://kgasil.github.io/iris/) · [K&G Vision](https://kgasil.github.io/)
 
