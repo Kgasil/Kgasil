@@ -114,6 +114,14 @@ These repositories include independent demonstrations, conceptual specifications
 
 </details>
 
+## Project Eden — Creative initiative / Iniciativa criativa
+
+Project Eden é uma iniciativa independente de criação de jogos e experiências interativas, voltada à aplicação de aprendizados, experimentação e criatividade. **Status: em desenvolvimento.** Títulos e detalhes permanecem reservados.
+
+Project Eden is an independent game and interactive experience initiative focused on applied learning, experimentation and creativity. **Status: in development.** Titles and details remain private.
+
+[Site / Website](https://kgasil.github.io/eden/)
+
 ## Technical capabilities
 
 | Area | Tools and practices |
