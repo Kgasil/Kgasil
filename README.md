@@ -45,30 +45,34 @@ I am a Production Engineering student at UNIVESP and an Industrial Chemistry tec
 
 [View all case studies](https://kgasil.github.io/portfolio/cases.html) · [Interactive portfolio lab](https://kgasil.github.io/portfolio/lab.html) · [All repositories](https://github.com/Kgasil?tab=repositories)
 
-## K&G Vision — Business Solutions / Frutos do GRAAL
+## K&G Vision — Independent Creations / Frutos do GRAAL
 
-Independent solutions inspired by the GRAAL methodology, separate from its five research and development pillars.
+Independent creations inspired by the GRAAL methodology, separate from its five research and development pillars.
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://kgasil.github.io/nexus/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/nexus/assets/synergy.svg" width="100" alt="Nexus"></a><h3>Nexus</h3><em>Integration &amp; Transformation</em></td>
-    <td align="center" width="33%"><a href="https://kgasil.github.io/vinculum/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/vinculum/assets/vinculum.svg" width="100" alt="Vinculum"></a><h3>Vinculum</h3><em>Connection &amp; Automation</em></td>
-    <td align="center" width="33%"><a href="https://kgasil.github.io/iris/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/iris/assets/iris.svg" width="100" alt="Iris"></a><h3>Iris</h3><em>Human-Centered AI Assistance</em></td>
+    <td align="center" width="25%"><a href="https://kgasil.github.io/nexus/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/nexus/assets/synergy.svg" width="100" alt="Nexus"></a><h3>Nexus</h3><em>Integration &amp; Transformation</em></td>
+    <td align="center" width="25%"><a href="https://kgasil.github.io/vinculum/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/vinculum/assets/vinculum.svg" width="100" alt="Vinculum"></a><h3>Vinculum</h3><em>Connection &amp; Automation</em></td>
+    <td align="center" width="25%"><a href="https://kgasil.github.io/iris/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/iris/assets/iris.svg" width="100" alt="Iris"></a><h3>Iris</h3><em>Human-Centered AI Assistance</em></td>
+    <td align="center" width="25%"><a href="https://kgasil.github.io/eden/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/eden/assets/eden.svg" width="100" alt="Project Eden"></a><h3>Project Eden</h3><em>Games &amp; Interactive Experiences</em></td>
   </tr>
   <tr>
     <td>Technical proposals, cost composition, operational requests, SLA, approvals and traceable HVAC knowledge research.</td>
     <td>Multi-industry automation connecting customer conversations with commerce, services, scheduling, finance and delivery.</td>
     <td>Contextual conversational AI assistance, designed around authorized screen context, voice, text and accessibility.</td>
+    <td>Independent creative initiative for games and interactive experiences, applied learning and experimentation.</td>
   </tr>
   <tr>
     <td><strong>Status:</strong> Final private validation; controlled release preparation. Business inquiries open.</td>
     <td><strong>Status:</strong> Development complete; rollout underway.</td>
     <td><strong>Status:</strong> Development complete; private Windows rollout underway.</td>
+    <td><strong>Status:</strong> Private development; titles, details and dates reserved.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://kgasil.github.io/nexus/">Website</a> · <a href="https://kgasil.github.io/nexus/#demo">Demo</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/nexus">Docs</a></td>
     <td align="center"><a href="https://kgasil.github.io/vinculum/">Website</a> · <a href="https://kgasil.github.io/vinculum/#demo">Demo</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum">Docs</a></td>
     <td align="center"><a href="https://kgasil.github.io/iris/">Website &amp; Mini Lab</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/iris">Docs</a></td>
+    <td align="center"><a href="https://kgasil.github.io/eden/">Website</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/eden">Docs</a></td>
   </tr>
 </table>
 
@@ -114,34 +118,13 @@ These repositories include independent demonstrations, conceptual specifications
 
 </details>
 
-## Project Eden — Creative initiative / Iniciativa criativa
-
-Project Eden é uma iniciativa independente de criação de jogos e experiências interativas, voltada à aplicação de aprendizados, experimentação e criatividade. **Status: em desenvolvimento.** Títulos e detalhes permanecem reservados.
-
-Project Eden is an independent game and interactive experience initiative focused on applied learning, experimentation and creativity. **Status: in development.** Titles and details remain private.
-
-[Site / Website](https://kgasil.github.io/eden/)
-
-## Technical capabilities
-
-| Area | Tools and practices |
-| --- | --- |
-| Data & BI | SQL, Excel, Power BI, reporting, KPIs, data quality |
-| Automation | Google Apps Script, REST APIs, webhooks, n8n, Make |
-| Development practice | Python, Flask, Java, JavaScript, SQLite |
-| Learning and research | Data engineering, LLM integration, AI evaluation, security and assurance |
-
-**Ongoing supplementary learning:** Data Science Academy — Fundamentals of Data Science and AI (24 h), Data Engineering (24 h), Python (96 h), Power BI; Coddy — Java; TryHackMe — Cybersecurity (in progress, duration unspecified). Courses in progress, not completed certifications.
-
----
-
 ## K&G Vision — Research & Development / GRAAL
 
 <p align="center"><a href="https://kgasil.github.io/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/assets/brand-banner.svg?v=20261127-graal" alt="K&amp;G Vision — Intelligence Without Boundaries. Engineered for Trust." width="900"></a></p>
 
 **GRAAL: Learn · Build · Protect · Simplify · Evolve**
 
-Five projects with complementary missions. Nexus, Vinculum and Iris are independent business solutions by the brand, not additional GRAAL pillars.
+Five projects with complementary missions. Nexus, Vinculum, Iris and Project Eden are independent creations by the brand, not additional GRAAL pillars.
 
 | Pillar | Project | Explore |
 | --- | --- | --- |
@@ -170,7 +153,7 @@ Sou estudante de Engenharia de Produção na UNIVESP e técnico em Química Indu
 
 **Nexus** (propostas técnicas e conhecimento HVAC), **Vinculum** (automação multissetorial de atendimento e operações) e **Iris** (assistência contextual por IA, com acessibilidade e privacidade desde a concepção) são criações empresariais independentes da K&G Vision. O Vinculum Connect reúne demonstrações privadas personalizáveis de recepção pelo WhatsApp, agenda, SDR, closer, propostas, acompanhamento e suporte. O Nexus está na fase final de homologação privada e preparação para lançamento controlado; os demais projetos seguem suas respectivas etapas de implantação. Nos testes, o Nexus reduziu o tempo por proposta de 10 para 5 minutos (50%); o Vinculum automatiza respostas antes manuais (referências de 10 min em restaurantes e 30 min em manutenção), com revisão humana de exceções; o Iris oferece assistência em tempo real em lugar de pesquisas manuais com referência de 5 minutos. As demonstrações públicas continuam fictícias; os resultados não são indicadores comerciais auditados. O GRAAL permanece composto exclusivamente por cinco pilares.
 
-[Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [Iris](https://kgasil.github.io/iris/) · [K&G Vision](https://kgasil.github.io/)
+[Portfólio em português](https://kgasil.github.io/portfolio/) · [Currículo](https://kgasil.github.io/portfolio/resume.html) · [Estudos de caso](https://kgasil.github.io/portfolio/cases.html) · [Nexus](https://kgasil.github.io/nexus/) · [Vinculum](https://kgasil.github.io/vinculum/) · [Iris](https://kgasil.github.io/iris/) · [Project Eden](https://kgasil.github.io/eden/) · [K&G Vision](https://kgasil.github.io/)
 
 <details>
 <summary>Experiência e formação complementar</summary>
@@ -198,6 +181,7 @@ A public overview of development priorities, not a delivery commitment. Internal
 | Nexus | Controlled rollout, acceptance and technical knowledge coverage | [Public overview](https://kgasil.github.io/nexus/) |
 | Vinculum | Controlled rollout and external integration acceptance | [Public overview](https://kgasil.github.io/vinculum/) |
 | Iris | Windows rollout, accessibility and consent-first validation | [Public overview](https://kgasil.github.io/iris/) |
+| Project Eden | Creative exploration and private development | [Public overview](https://kgasil.github.io/eden/) |
 | GRAAL | Research, learning and product quality | [Component catalog](https://github.com/Kgasil/kgasil.github.io/blob/main/docs/graal-catalog.md) |
 | Security & trust | Preserve release gates, review evidence and maintain documented restrictions | [Security policy](https://github.com/Kgasil/kgasil.github.io/blob/main/SECURITY.md) |
 
