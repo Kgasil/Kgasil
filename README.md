@@ -54,13 +54,13 @@ Independent creations inspired by the GRAAL methodology, separate from its five 
     <td align="center" width="25%"><a href="https://kgasil.github.io/nexus/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/nexus/assets/synergy.svg" width="100" alt="Nexus"></a><h3>Nexus</h3><em>Integration &amp; Transformation</em></td>
     <td align="center" width="25%"><a href="https://kgasil.github.io/vinculum/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/vinculum/assets/vinculum.svg" width="100" alt="Vinculum"></a><h3>Vinculum</h3><em>Connection &amp; Automation</em></td>
     <td align="center" width="25%"><a href="https://kgasil.github.io/iris/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/iris/assets/iris.svg" width="100" alt="Iris"></a><h3>Iris</h3><em>Human-Centered AI Assistance</em></td>
-    <td align="center" width="25%"><a href="https://kgasil.github.io/eden/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/eden/assets/eden.svg" width="100" alt="Project Eden"></a><h3>Project Eden</h3><em>Games &amp; Interactive Experiences</em></td>
+    <td align="center" width="25%"><a href="https://kgasil.github.io/eden/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/eden/assets/eden.svg" width="100" alt="Project Eden"></a><h3>Project Eden</h3><em>Interactive Experiences</em></td>
   </tr>
   <tr>
     <td>Technical proposals, cost composition, operational requests, SLA, approvals and traceable HVAC knowledge research.</td>
     <td>Multi-industry automation connecting customer conversations with commerce, services, scheduling, finance and delivery.</td>
     <td>Contextual conversational AI assistance, designed around authorized screen context, voice, text and accessibility.</td>
-    <td>Independent creative initiative for games and interactive experiences, applied learning and experimentation.</td>
+    <td>Independent creative initiative for interactive experiences, applied learning and experimentation.</td>
   </tr>
   <tr>
     <td><strong>Status:</strong> Final private validation; controlled release preparation. Business inquiries open.</td>
