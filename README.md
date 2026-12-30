@@ -45,6 +45,10 @@ I am a Production Engineering student at UNIVESP and an Industrial Chemistry tec
 
 [View all case studies](https://kgasil.github.io/portfolio/cases.html) · [Interactive portfolio lab](https://kgasil.github.io/portfolio/lab.html) · [All repositories](https://github.com/Kgasil?tab=repositories)
 
+## Learning Projects / Projetos de aprendizado
+
+- **DataLink** — independent, AI-assisted educational project exploring C#, ASP.NET Core MVC, Entity Framework Core, SQL Server and REST APIs with fictional datasets. Native validation and public demo publication pending. / Projeto educacional independente de integração e qualidade de dados, com assistência de IA e homologação nativa pendente.
+
 ## K&G Vision — Independent Creations / Frutos do GRAAL
 
 Independent creations inspired by the GRAAL methodology, separate from its five research and development pillars.
