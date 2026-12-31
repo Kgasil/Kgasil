@@ -67,7 +67,7 @@ Independent creations inspired by the GRAAL methodology, separate from its five 
     <td>Independent creative initiative for interactive experiences, applied learning and experimentation.</td>
   </tr>
   <tr>
-    <td><strong>Status:</strong> Final private validation; controlled release preparation. Business inquiries open.</td>
+    <td><strong>Status:</strong> CORE100 distribution packages consolidated; private acceptance and external integrations remain subject to their own validation gates.</td>
     <td><strong>Status:</strong> Development complete; rollout underway.</td>
     <td><strong>Status:</strong> Development complete; private Windows rollout underway.</td>
     <td><strong>Status:</strong> Private development; titles, details and dates reserved.</td>
